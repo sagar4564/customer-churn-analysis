@@ -38,10 +38,10 @@ Analyze customer churn data to identify key factors influencing customer attriti
 
 ## Recommendations
 
-* Strengthen onboarding and engagement for new customers
-* Explore retention incentives for month-to-month customers
-* Investigate service-related concerns among fiber-optic users
-* Prioritise VIP retention based on risk classification and revenue exposure
+* Help new customers get familiar with the services during their first few months
+* Offer better plans or discounts to customers who are considering leaving
+* Look into why fiber-optic customers are leaving more often
+* Keep an eye on VIP customers who may be at risk of leaving
 
 ## Data Source
 
