@@ -1,2 +1,43 @@
-# customer-churn-analysis
-Customer churn analysis using SQL and Power BI, featuring interactive dashboards, VIP risk segmentation and revenue analysis.
+# Customer-churn-analysis
+
+## Project Overview
+
+Analyze customer churn data to identify key factors influencing customer attrition, evaluate VIP customer risk and uncover opportunities to improve customer retention
+
+## Tools Used
+
+- SQL
+- Power BI
+- Power Query
+- DAX
+
+## Process
+
+* Explored and analysed customer data using SQL queries
+* Cleaned and transformed data using Power Query
+* Created calculated measures and KPIs using DAX
+* Developed a two-page interactive Power BI report
+  
+## Dashboards
+
+
+## Key Findings
+
+* Customers with 0–6 months of tenure have the highest churn rate at 52.94%
+* Month-to-month contracts account for the largest share of churned customers
+* Fiber-optic customers show a higher churn rate than DSL customers
+* Medium-risk VIPs contribute the highest revenue at risk, approximately $29K
+
+## Recommendations
+
+* Strengthen onboarding and engagement for new customers
+* Explore retention incentives for month-to-month customers
+* Investigate service-related concerns among fiber-optic users
+* Prioritise VIP retention based on risk classification and revenue exposure
+
+## Data Source
+
+This project is based on the Cyclistic Bike Share case study from the Google Data Analytics Professional Certificate
+
+Dataset:
+https://divvy-tripdata.s3.amazonaws.com/index.html
