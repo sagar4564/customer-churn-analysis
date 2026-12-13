@@ -21,6 +21,12 @@ Analyze customer churn data to identify key factors influencing customer attriti
 ## Dashboards
 
 
+![image alt]()
+
+
+![image alt]()
+
+
 ## Key Findings
 
 * Customers with 0–6 months of tenure have the highest churn rate at 52.94%
