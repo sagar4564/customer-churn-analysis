@@ -20,9 +20,11 @@ Analyze customer churn data to identify key factors influencing customer attriti
   
 ## Dashboards
 
+### Page 1 – Customer Churn Analysis
 
 ![image alt](https://github.com/sagar4564/customer-churn-analysis/blob/main/Churn%20summary.png)
 
+### Page 2 – VIP Customer Risk & Revenue Analysis
 
 ![image alt](https://github.com/sagar4564/customer-churn-analysis/blob/main/Risk%20analysis.png)
 
