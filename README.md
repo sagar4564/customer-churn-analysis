@@ -21,10 +21,10 @@ Analyze customer churn data to identify key factors influencing customer attriti
 ## Dashboards
 
 
-![image alt]()
+![image alt](https://github.com/sagar4564/customer-churn-analysis/blob/main/Churn%20summary.png)
 
 
-![image alt]()
+![image alt](https://github.com/sagar4564/customer-churn-analysis/blob/main/Risk%20analysis.png)
 
 
 ## Key Findings
