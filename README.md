@@ -17,6 +17,12 @@ Analyze customer churn data to identify key factors influencing customer attriti
 * Cleaned and transformed data using Power Query
 * Created calculated measures and KPIs using DAX
 * Developed a two-page interactive Power BI report
+
+## SQL Analysis 
+
+SQL queries used to explore customer churn patterns and identify factors associated with customer attiriton
+
+[View SQL Queries](https://github.com/sagar4564/customer-churn-analysis/blob/main/CustomerChurnSQL.sql)
   
 ## Dashboards
 
