@@ -51,7 +51,7 @@ SQL queries used to explore customer churn patterns and identify factors associa
 
 ## Data Source
 
-This project is based on the Cyclistic Bike Share case study from the Google Data Analytics Professional Certificate
+This project is based on the Telco Customer Churn dataset 
 
 Dataset:
-https://divvy-tripdata.s3.amazonaws.com/index.html
+https://www.kaggle.com/datasets/blastchar/telco-customer-churn
